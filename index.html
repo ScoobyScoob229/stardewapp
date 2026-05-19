@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stardew Valley Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Stardew Guide</h1>
+        <p>Your offline pocket companion</p>
+    </header>
+
+    <div class="controls">
+        <input type="text" id="searchBar" placeholder="Search villagers, gifts, secrets...">
+        
+        <div class="tabs">
+            <button id="npcTabBtn" class="active">Villagers 👤</button>
+            <button id="secretTabBtn">Secrets 🤫</button>
+        </div>
+    </div>
+
+    <main>
+        <div id="npcContainer" class="grid-view"></div>
+        <div id="secretContainer" class="grid-view hidden"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
